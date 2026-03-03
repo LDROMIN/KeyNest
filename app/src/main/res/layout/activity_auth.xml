@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center"
+    android:background="@color/background">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Добро пожаловать в KeyNest"
+        android:textSize="26sp"
+        android:textColor="@color/neon_purple"
+        android:textStyle="bold"
+        android:layout_marginBottom="32dp" />
+
+    <EditText
+        android:id="@+id/passwordInput"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:hint="Введите пароль"
+        android:inputType="textPassword"
+        android:paddingLeft="16dp"
+        android:paddingRight="48dp"
+        android:textColor="@color/text_primary"
+        android:textColorHint="@color/text_secondary"
+        android:background="@drawable/neon_edittext_bg"
+        android:layout_marginBottom="20dp"
+        android:imeOptions="actionDone"
+        android:drawableRight="@drawable/ic_eye" />
+
+    <Button
+        android:id="@+id/loginButton"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:text="Войти"
+        android:textAllCaps="false"
+        android:textSize="18sp"
+        android:textColor="@color/neon_purple"
+        android:background="@drawable/neon_button_selector" />
+
+</LinearLayout>

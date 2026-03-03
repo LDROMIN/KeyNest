@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Фон -->
+    <color name="background">#0D0215</color>          <!-- Очень тёмно-фиолетовый -->
+    <color name="surface">#1A0B2E</color>             <!-- Чуть светлее для карточек -->
+
+    <!-- Текст -->
+    <color name="text_primary">#E0D6FF</color>         <!-- Светло-фиолетовый текст -->
+    <color name="text_secondary">#A99ACF</color>       <!-- Приглушённый фиолетовый -->
+
+    <!-- Акценты -->
+    <color name="neon_purple">#BF40BF</color>          <!-- Яркий неоново-фиолетовый -->
+    <color name="neon_purple_dark">#8A2BE2</color>     <!-- Для нажатого состояния -->
+
+    <!-- Ошибки / удаление -->
+    <color name="danger">#FF5252</color>
+</resources>

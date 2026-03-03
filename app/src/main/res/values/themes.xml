@@ -1,0 +1,18 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.KeyNest" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <!-- Цвета -->
+        <item name="android:windowBackground">@color/background</item>
+        <item name="colorPrimary">@color/neon_purple</item>
+        <item name="colorPrimaryVariant">@color/neon_purple_dark</item>
+        <item name="colorOnPrimary">@color/text_primary</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+
+        <!-- Текст -->
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+
+        <!-- Отключаем системные анимации/эффекты, мешающие неону -->
+        <item name="android:windowDisablePreview">true</item>
+    </style>
+</resources>
